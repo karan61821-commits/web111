@@ -1,0 +1,88 @@
+/* =======================================================
+   responsive.css
+   Mobile-first breakpoints. Base styles in style.css are
+   already sized for small screens — this file adjusts
+   things UP as the screen gets bigger, plus a few
+   mobile-only fixes (nav collapse, single column cards).
+   ======================================================= */
+
+/* ---------- small phones (320–374px) tighten spacing ---------- */
+@media (max-width: 374px) {
+  .hero h1 { font-size: 17px; }
+  .hero p { font-size: 19px; }
+  .terminal-body { padding: 14px; }
+  .card-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- mobile nav (up to 640px) ---------- */
+@media (max-width: 640px) {
+  .nav-toggle { display: flex; }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy-deep);
+    border-bottom: var(--border);
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease;
+  }
+
+  .nav-links.open { max-height: 220px; }
+
+  .nav-links a {
+    box-shadow: none;
+    border: none;
+    border-bottom: 2px solid var(--navy);
+    padding: 16px 20px;
+    width: 100%;
+    text-align: left;
+    font-size: 11px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a:focus-visible {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .card-grid { grid-template-columns: 1fr; }
+
+  .form-grid { grid-template-columns: 1fr; }
+
+  .filters { gap: 8px; }
+  .filter-btn { flex: 1 1 calc(50% - 8px); text-align: center; }
+}
+
+/* ---------- 375–429px ---------- */
+@media (min-width: 375px) and (max-width: 429px) {
+  .card-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- 430–767px: two-up filters, single column cards ---------- */
+@media (min-width: 430px) and (max-width: 767px) {
+  .card-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- tablets (768–1023px) ---------- */
+@media (min-width: 768px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .filter-btn { flex: 0 0 auto; }
+}
+
+/* ---------- desktop (1024px+) ---------- */
+@media (min-width: 1024px) {
+  .card-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* ---------- large desktop (1440px+) ---------- */
+@media (min-width: 1440px) {
+  .wrap { max-width: 1280px; }
+}
+
+/* never allow horizontal scroll regardless of breakpoint */
+html, body { max-width: 100%; overflow-x: hidden; }

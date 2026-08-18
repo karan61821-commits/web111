@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Study Hub — Explore</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-bar">
+      <a href="index.html" class="logo">
+        <span class="logo-cursor"></span>
+        CLASS STUDY 
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">EXPLORE</a></li>
+        <li><a href="upload.html">UPLOAD</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page-main">
+
+    <section class="hero">
+      <span class="hero-tag">★ CLASS RESOURCE ★</span>
+      <h1>Everything Your Class Needs,<br><span class="accent">In One Place.</span></h1>
+      <p>Find notes, assignments, PDFs, practical files and other study material shared by our class.</p>
+    </section>
+
+    <div class="wrap">
+
+      <div class="terminal">
+        <div class="terminal-bar">
+          <span class="terminal-dot c1"></span>
+          <span class="terminal-dot c2"></span>
+          <span class="terminal-dot c3"></span>
+          <span class="terminal-title">search.exe</span>
+        </div>
+        <div class="terminal-body">
+          <div class="search-row">
+            <span class="prompt">&gt;</span>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search notes, subjects, files..."
+              autocomplete="off"
+            />
+            <span class="cursor-blink"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="filters" id="filterBar"></div>
+
+      <h2 class="section-heading">
+        <span id="resultsCount">Resources</span>
+      </h2>
+
+      <div class="card-grid" id="cardGrid"></div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Made by students, for students.🚀
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/explore.js"></script>
+</body>
+</html>

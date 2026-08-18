@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class Study Hub — Upload</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-bar">
+      <a href="index.html" class="logo">
+        <span class="logo-cursor"></span>
+        CLASS STUDY HUB
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">EXPLORE</a></li>
+        <li><a href="upload.html" class="active">UPLOAD</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page-main">
+
+    <section class="upload-hero">
+      <h1>Share Study Material</h1>
+      <p>Upload notes and useful resources for your classmates.</p>
+    </section>
+
+    <div class="wrap">
+      <div class="terminal" style="margin-top: 24px;">
+        <div class="terminal-bar">
+          <span class="terminal-dot c1"></span>
+          <span class="terminal-dot c2"></span>
+          <span class="terminal-dot c3"></span>
+          <span class="terminal-title">upload.exe</span>
+        </div>
+        <div class="terminal-body">
+
+          <div class="success-banner" id="successBanner">
+            🚀 Material ready to be added! Real file storage will be connected in the future.
+          </div>
+
+          <form id="uploadForm" novalidate>
+            <div class="form-grid">
+
+              <div class="field full">
+                <label for="fieldFile">File</label>
+                <input type="file" id="fieldFile" name="file" />
+              </div>
+
+              <div class="field full">
+                <label for="fieldTitle">Title</label>
+                <input type="text" id="fieldTitle" name="title" placeholder="e.g. Python Loops Notes" />
+              </div>
+
+              <div class="field">
+                <label for="fieldSubject">Subject</label>
+                <select id="fieldSubject" name="subject">
+                  <option value="">Select subject</option>
+                  <option>Python</option>
+                  <option>C Programming</option>
+                  <option>Data Structures</option>
+                  <option>Web Development</option>
+                  <option>Computer Networks</option>
+                  <option>Operating Systems</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="fieldType">Type</label>
+                <select id="fieldType" name="type">
+                  <option value="">Select type</option>
+                  <option>Notes</option>
+                  <option>PDF</option>
+                  <option>Assignment</option>
+                  <option>Practical</option>
+                  <option>Question Paper</option>
+                  <option>Code</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div class="field full">
+                <label for="fieldDescription">Description</label>
+                <textarea id="fieldDescription" name="description" placeholder="What's in this file?"></textarea>
+              </div>
+
+              <div class="field full">
+                <label for="fieldUploader">Uploaded by</label>
+                <input type="text" id="fieldUploader" name="uploadedBy" placeholder="Your name" />
+              </div>
+
+            </div>
+
+            <button type="submit" class="submit-btn">UPLOAD MATERIAL</button>
+
+            <p class="form-note">
+              This is a frontend-only demo — files aren't actually sent anywhere yet.
+              Real cloud storage will be connected in a future update.
+            </p>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Made by students, for students.🚀
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/upload.js"></script>
+</body>
+</html>
